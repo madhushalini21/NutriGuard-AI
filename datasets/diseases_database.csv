@@ -1,0 +1,7 @@
+disease,risk_ingredients,protective_ingredients,dietary_recommendation
+Diabetes,Sugar;Refined Wheat Flour;High Fructose Corn Syrup,Fiber;Whole Grains;Legumes,Reduce refined sugars and choose low-glycemic index foods
+Heart Disease,Palm Oil;Saturated Fat;Trans Fat;Salt,Omega-3;Fiber;Unsaturated Fats,Limit saturated fats and increase plant-based foods
+Obesity,Sugar;High Fructose Corn Syrup;Trans Fat,Fiber;Protein;Whole Grains,Consume whole foods and monitor portion sizes
+Hypertension,Salt;Sodium;Saturated Fat,Potassium;Magnesium;Calcium,Reduce sodium intake and increase potassium-rich foods
+Allergies,Artificial Colors;Peanuts;Tree Nuts;Shellfish;Eggs;Soy,Whole Foods;Organic Products,Avoid known allergens and read labels carefully
+Celiac Disease,Wheat;Barley;Rye,Rice;Quinoa;Corn;Oats (certified),Strictly avoid gluten-containing grains
